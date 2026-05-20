@@ -1,0 +1,29 @@
+[basic]
+api_base = "your-api-base"
+model = "your-model-name"
+api_key = "your-api-key"
+
+[clarify]
+api_base = "your-api-base"
+model = "your-model-name"
+api_key = "your-api-key"
+
+[planner]
+api_base = "your-api-base"
+model = "your-model-name"
+api_key = "your-api-key"
+
+[query_generation]
+api_base = "your-api-base"
+model = "your-model-name"
+api_key = "your-api-key"
+
+[evaluate]
+api_base = "your-api-base"
+model = "your-model-name"
+api_key = "your-api-key"
+
+[report]
+api_base = "your-api-base"
+model = "your-model-name"
+api_key = "your-api-key"

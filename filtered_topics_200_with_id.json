@@ -1,0 +1,1402 @@
+[
+    {
+        "id": 1,
+        "topic_cn": "大语言模型（LLM）价格战对全球云计算市场格局的战略影响分析 (2024-2025)",
+        "topic_en": "Strategic Impact Analysis of Large Language Model (LLM) Price Wars on the Global Cloud Computing Market Structure (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 2,
+        "topic_cn": "量子计算在制药行业新药研发领域的商业化可行性与投资回报周期评估 (2025-2030)",
+        "topic_en": "Commercial Viability and ROI Assessment of Quantum Computing for Drug Discovery in the Pharmaceutical Industry (2025-2030)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 3,
+        "topic_cn": "LPWAN在工业与公用事业的竞争格局：NB-IoT/LTE-M与LoRa/mioty的政策与商业化比较（2024-2025）",
+        "topic_en": "LPWAN Competition in Industry and Utilities: Policy and Commercialization Comparison of NB-IoT/LTE-M vs. LoRa/mioty (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 4,
+        "topic_cn": "海底光缆的地缘安全与产业重构：路由多样化、登陆站安全与投资回报分析（2024-2025）",
+        "topic_en": "Subsea Cable Geosecurity and Industry Restructuring: Route Diversification, Landing Station Security, and ROI Analysis (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 5,
+        "topic_cn": "2025年中美L3/L4级自动驾驶责任认定框架与保险模式对比研究",
+        "topic_en": "Comparative Study on Liability Frameworks and Insurance Models for L3/L4 Autonomous Driving in China and the US (2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 6,
+        "topic_cn": "在轨服务、组装与制造（OSAM）的可行性分析与商业模式探索 (2025-2035)",
+        "topic_en": "Feasibility Analysis and Business Model Exploration for In-Orbit Servicing, Assembly, and Manufacturing (OSAM) (2025-2035)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 7,
+        "topic_cn": "全球AI数据中心算力-电力-散热协同：液冷与电力市场的战略博弈（2024-2025）",
+        "topic_en": "The Compute-Power-Cooling Triad in Global AI Data Centers: Strategic Dynamics of Liquid Cooling and Power Markets (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 8,
+        "topic_cn": "RISC-V产业生态的商业化临界点：移动、汽车与边缘计算的竞逐及地缘政治变量（2024-2025）",
+        "topic_en": "The Commercial Inflection of the RISC-V Ecosystem: Competition Across Mobile, Automotive, and Edge with Geopolitical Variables (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 9,
+        "topic_cn": "量子安全转型路线图：NIST后量子密码标准与企业迁移的合规、成本与风险（2024-2025）",
+        "topic_en": "Quantum-Safe Transformation Roadmap: NIST Post-Quantum Cryptography Standards and Enterprise Migration Compliance, Cost, and Risk (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 10,
+        "topic_cn": "视频生成与数字人合规边界：版权、人格权与平台治理在亚洲、欧盟与美国的比较（2025）",
+        "topic_en": "Compliance Boundaries for Video Generation and Digital Avatars: Comparative IP, Personality Rights, and Platform Governance in Asia, the EU, and the US (2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 11,
+        "topic_cn": "数据跨境与算法合规对大模型商业化的影响：欧盟AI法案、中国数据出境与美国版权诉讼的交叉效应（2024-2025）",
+        "topic_en": "Cross-Border Data and Algorithm Compliance Impact on Foundation Model Commercialization: Interplay of the EU AI Act, China's Data Export Regime, and US Copyright Litigation (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 12,
+        "topic_cn": "工业元宇宙与数字孪生的价值实现：标准（USD/OPC UA）、OT/IT融合与ROI评估（2024-2025）",
+        "topic_en": "Value Realization in the Industrial Metaverse and Digital Twins: Standards (USD/OPC UA), OT/IT Convergence, and ROI Assessment (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 13,
+        "topic_cn": "HBM与CXL驱动的内存体系重构：AI基础设施供应链与价格周期展望（2024-2025）",
+        "topic_en": "Memory Architecture Recomposition via HBM and CXL: AI Infrastructure Supply Chain and Pricing Cycles Outlook (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 14,
+        "topic_cn": "软件定义汽车与区域控制架构：车载计算、OTA合规与供应链重塑（2024-2025）",
+        "topic_en": "Software-Defined Vehicles and Zonal Architectures: In-Vehicle Compute, OTA Compliance, and Supply Chain Reshaping (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 15,
+        "topic_cn": "汽车功率半导体（SiC/GaN）扩产周期与成本拐点：车企垂直整合的成败因素（2024-2025）",
+        "topic_en": "SiC/GaN Power Semiconductor Expansion Cycles and Cost Inflections: Success Factors in OEM Vertical Integration (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 16,
+        "topic_cn": "AI原生网络架构：DPU/SmartNIC与以太网对InfiniBand的路线之争及TCO测算（2024-2025）",
+        "topic_en": "AI-Native Networking Architectures: DPU/SmartNIC and Ethernet vs. InfiniBand Strategy and TCO Modeling (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 17,
+        "topic_cn": "企业级生成式AI落地评估：RAG架构的成本、质量与安全基准（2024-2025）",
+        "topic_en": "Enterprise Generative AI Adoption Assessment: Cost, Quality, and Security Benchmarks for RAG Architectures (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 18,
+        "topic_cn": "云-边-端协同AI推理：ONNX/MLIR生态、模型切分与隐私合规的工程实践（2024-2025）",
+        "topic_en": "Cloud-Edge-Device Collaborative AI Inference: ONNX/MLIR Ecosystems, Model Partitioning, and Privacy Compliance Practices (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 19,
+        "topic_cn": "开放算力市场与“算力即服务”（CaaS）：合规、计量与碳边界的全球比较（2024-2025）",
+        "topic_en": "Open Compute Markets and Compute-as-a-Service (CaaS): Global Comparison of Compliance, Metering, and Carbon Boundaries (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 20,
+        "topic_cn": "数据中心碳中和路径：Scope 2/3核算、可再生PPA与余热回收的监管与经济性（2024-2025）",
+        "topic_en": "Data Center Net-Zero Pathways: Scope 2/3 Accounting, Renewable PPAs, and Waste Heat Reuse - Regulatory and Economic Analysis (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 21,
+        "topic_cn": "机密计算与隐私计算落地：TEE、MPC与FHE在金融与医疗的合规与性能权衡（2024-2025）",
+        "topic_en": "Confidential and Privacy-Preserving Computing: TEE, MPC, and FHE Trade-offs in Financial and Healthcare Compliance and Performance (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 22,
+        "topic_cn": "量子计算路线图比较：超导与光量子的产业成熟度、人才与资本投入全球对比（2024-2025）",
+        "topic_en": "Quantum Computing Roadmap Comparison: Global Benchmarks of Maturity, Talent, and Capital for Superconducting vs. Photonic Approaches (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 23,
+        "topic_cn": "AI PC与在端智能生态竞争：Windows on Arm、x86 NPU与开发者工具链的迁移成本（2024-2025）",
+        "topic_en": "AI PCs and On-Device Intelligence: Migration Costs Across Windows on Arm, x86 NPUs, and Developer Toolchains (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 24,
+        "topic_cn": "智能制造私有5G网络：TSN/5G共存、边缘云与安全认证的工程与商业可行性（2024-2025）",
+        "topic_en": "Private 5G for Smart Manufacturing: TSN/5G Coexistence, Edge Cloud, and Security Certification - Engineering and Business Feasibility (2024-2025)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 25,
+        "topic_cn": "High-NA EUV光刻技术在2nm制程节点的良率挑战与成本效益分析",
+        "topic_en": "Yield Challenges and Cost-Benefit Analysis of High-NA EUV Lithography at 2nm Process Nodes",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 26,
+        "topic_cn": "生成式AI在创新药研发（AIDD）中的湿实验验证率与商业化壁垒",
+        "topic_en": "Wet-Lab Validation Rates and Commercialization Barriers of Generative AI in Drug Discovery (AIDD)",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 27,
+        "topic_cn": "RISC-V架构在AIoT时代的崛起及其对ARM/x86双寡头格局的战略挑战研究",
+        "topic_en": "A Study on the Rise of the RISC-V Architecture in the AIoT Era and Its Strategic Challenge to the ARM/x86 Duopoly",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 28,
+        "topic_cn": "空间计算时代：苹果Vision Pro封闭生态与Meta开放生态的战略路径对比分析",
+        "topic_en": "The Spatial Computing Era: A Comparative Strategic Analysis of Apple's Vision Pro Closed Ecosystem vs. Meta's Open Ecosystem Approach",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 29,
+        "topic_cn": "欧洲与亚洲“主权云”发展趋势及其对美国超大规模云服务商的战略影响评估",
+        "topic_en": "Strategic Impact Assessment of the 'Sovereign Cloud' Trend in Europe and Asia on US-based Hyperscalers",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 30,
+        "topic_cn": "“数据闭环”作为L4级自动驾驶核心壁垒的比较分析：特斯拉、Waymo与中国新势力的策略差异",
+        "topic_en": "Data Loop as a Core Competitive Barrier in L4 Autonomous Driving: A Comparative Analysis of Tesla, Waymo, and Chinese Startups' Strategies",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 31,
+        "topic_cn": "硅光子技术在高性能计算与AI硬件中突破冯·诺依曼瓶颈的潜力与商业化路径分析",
+        "topic_en": "Analysis of Silicon Photonics' Potential to Overcome the von Neumann Bottleneck in HPC and AI Hardware, and Its Commercialization Path",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 32,
+        "topic_cn": "LLM在量化交易中的应用战略展望：Alpha挖掘、风险管理与市场影响分析",
+        "topic_en": "Strategic Outlook for LLM Application in Quantitative Trading: Analysis of Alpha Generation, Risk Management, and Market Impact",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 33,
+        "topic_cn": "绿氢生产技术路线（电解水及其他）的战略比较与基础设施建设挑战研究",
+        "topic_en": "A Strategic Comparison of Green Hydrogen Production Technology Routes (Electrolysis vs. Others) and Infrastructure Development Challenges",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 34,
+        "topic_cn": "自主移动机器人（AMR）在智慧仓储领域的应用：投资回报率（ROI）与运营效率的比较研究",
+        "topic_en": "Adoption of Autonomous Mobile Robots (AMRs) in Smart Warehousing: A Comparative Study of ROI and Operational Efficiency",
+        "category_code": "TMT_HARD_TECH",
+        "category_name": "TMT & 硬科技"
+    },
+    {
+        "id": 35,
+        "topic_cn": "钙钛矿太阳能电池的商业化路径与供应链风险评估 (2024-2025)",
+        "topic_en": "Commercialization Pathways and Supply Chain Risk Assessment for Perovskite Solar Cells (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 36,
+        "topic_cn": "增强型地热系统（EGS）商业化进程与规模化挑战（2024-2025）",
+        "topic_en": "Enhanced Geothermal Systems (EGS): Commercialization Progress and Scale-up Challenges (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 37,
+        "topic_cn": "浮式海上风电商业化障碍与港口/物流生态系统建设：日韩与欧洲的对比研究（2024-2025）",
+        "topic_en": "Floating Offshore Wind: Commercialization Barriers and Port/Logistics Ecosystem Development—Japan/Korea vs Europe (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 38,
+        "topic_cn": "海上风电成本通胀与拍卖设计改革：欧盟、英国与美国的对比分析（2024-2025）",
+        "topic_en": "Offshore Wind Cost Inflation and Auction Design Reforms: Comparative Analysis of the EU, UK, and US (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 39,
+        "topic_cn": "范围三（Scope 3）碳核算与供应链脱碳：ISSB与欧盟CSRD下的合规挑战（2024-2025）",
+        "topic_en": "Scope 3 Accounting and Supply Chain Decarbonization: Compliance Challenges under ISSB and the EU CSRD (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 40,
+        "topic_cn": "油气行业甲烷排放：MRV技术成熟度、法规升级与合规成本评估（2024-2025）",
+        "topic_en": "Methane Emissions in Oil & Gas: MRV Technology Maturity, Regulatory Upgrades, and Compliance Cost Assessment (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 41,
+        "topic_cn": "长时储能（LDES）技术路线与电力市场商业模式可行性研究（2024-2025）",
+        "topic_en": "Long-Duration Energy Storage (LDES): Technology Pathways and Business Model Viability in Liberalized Power Markets (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 42,
+        "topic_cn": "电动汽车充电基础设施：电网影响、V2G融合与商业模式创新（2024-2025）",
+        "topic_en": "EV Charging Infrastructure: Grid Impact, V2G Integration, and Business Model Innovation (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 43,
+        "topic_cn": "关键矿产（锂、镍、石墨）的价格周期与产能扩张风险：2024-2025供需情景分析",
+        "topic_en": "Critical Minerals (Lithium, Nickel, Graphite): Price Cycles, Capacity Expansion Risks, and 2024-2025 Supply–Demand Scenarios",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 44,
+        "topic_cn": "绿色电力采购与24/7碳自由电力策略：企业PPA与时匹配机制的比较研究（2024-2025）",
+        "topic_en": "Green Power Procurement and 24/7 Carbon-Free Energy: Comparative Study of Corporate PPAs and Temporal Matching Mechanisms (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 45,
+        "topic_cn": "低碳水泥与熟料替代（LC3、SCM）的市场化与标准化挑战（2024-2025）",
+        "topic_en": "Low-Carbon Cement and Clinker Substitution (LC3, SCM): Market Adoption and Standardization Challenges (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 46,
+        "topic_cn": "小型模块化核电（SMR）：许可路径、融资结构与供应链风险的跨国比较（2024-2025）",
+        "topic_en": "Small Modular Reactors (SMR): Licensing Pathways, Financing Structures, and Supply Chain Risks—Cross-Country Comparison (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 47,
+        "topic_cn": "特高压/直流输电与可再生能源基地并网：跨省/跨境案例与瓶颈分析（2024-2025）",
+        "topic_en": "HVDC Transmission and Renewable Base Integration: Cross-Province/Cross-Border Case Studies and Bottleneck Analysis (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 48,
+        "topic_cn": "太阳能制造产业政策：中印对比——与美国IRA、印度PLI的联动及全球价格影响（2024-2025）",
+        "topic_en": "Solar Manufacturing Industrial Policy: China vs India—Interactions with the US IRA, India PLI, and Global Price Dynamics (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 49,
+        "topic_cn": "绿色金融分类标准比较：欧盟、中国、东盟与英国的差异及过渡活动界定（2024-2025）",
+        "topic_en": "Green Finance Taxonomies: Comparative Analysis of the EU, China, ASEAN, and UK—Definitions of Transitional Activities (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 50,
+        "topic_cn": "工业电气化与需求侧管理：高温电锅炉、工业热泵与储热的经济性评估（2024-2025）",
+        "topic_en": "Industrial Electrification and Demand-Side Management: Economics of High-Temperature Electric Boilers, Industrial Heat Pumps, and Thermal Storage (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 51,
+        "topic_cn": "生物甲烷与氢气掺混：欧盟与北美天然气管网的技术极限、安全标准与改造成本（2024-2025）",
+        "topic_en": "Biomethane and Hydrogen Blending in Gas Grids: Technical Limits, Safety Standards, and Retrofit Costs in the EU and North America (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 52,
+        "topic_cn": "2025年全球光伏供应链过剩危机与贸易壁垒韧性分析",
+        "topic_en": "Global PV Supply Chain: Oversupply Crisis and Trade Barrier Resilience Analysis (2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 53,
+        "topic_cn": "长时储能(LDES)技术竞逐：全钒液流电池与压缩空气储能的投资回报分析",
+        "topic_en": "Long-Duration Energy Storage (LDES) Competition: ROI Analysis of Vanadium Flow Batteries vs. Compressed Air",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 54,
+        "topic_cn": "下一代核聚变技术的战略展望：托卡马克与仿星器路线的竞争与私人资本布局",
+        "topic_en": "Strategic Outlook for Next-Generation Nuclear Fusion: Competition Between Tokamak and Stellarator Approaches and Private Sector Investment Landscape",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 55,
+        "topic_cn": "全球氢能认证与跨境贸易规则：对绿氢项目投融资的影响评估（2024-2025）",
+        "topic_en": "Global Hydrogen Certification and Cross-Border Trade Rules: Financing Implications for Green Hydrogen Projects (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 56,
+        "topic_cn": "绿色钢铁产业化路径：DRI-EAF部署与氢气供应链协同（2024-2025）",
+        "topic_en": "Industrialization Pathways for Green Steel: Coordinating DRI-EAF Deployment with Hydrogen Supply Chains (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 57,
+        "topic_cn": "航空可持续燃料（SAF）强制配比与原料约束：全球供需平衡与价格展望（2024-2025）",
+        "topic_en": "Sustainable Aviation Fuel (SAF) Mandates and Feedstock Constraints: Global Supply–Demand Balance and Price Outlook (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 58,
+        "topic_cn": "电网柔性与虚拟电厂（VPP）监管：中美欧试点经验与规模化路线图（2024-2025）",
+        "topic_en": "Grid Flexibility and Virtual Power Plant (VPP) Regulation: Pilot Lessons and Scale-up Roadmaps in China, the US, and the EU (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 59,
+        "topic_cn": "光伏供应链重构：UFLPA执法、贸易措施与本地化政策对非中国制造的推动（2024-2025）",
+        "topic_en": "Reshaping PV Supply Chains: UFLPA Enforcement, Trade Measures, and Localization Policies Driving Non-China Manufacturing (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 60,
+        "topic_cn": "电池回收与电池护照实施路径：欧盟电池法规与全球追溯体系的产业影响（2024-2025）",
+        "topic_en": "Battery Recycling and Passport Implementation: Impacts of the EU Battery Regulation and Global Traceability Systems (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 61,
+        "topic_cn": "热泵在建筑脱碳中的推广壁垒：电价结构、补贴与建筑规范的综合评估（2024-2025）",
+        "topic_en": "Heat Pumps in Building Decarbonization: Cross-Regional Adoption Barriers from Tariff Structures, Subsidies, and Building Codes (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 62,
+        "topic_cn": "碳移除技术（DAC/BECCS）：在ICVCM与美欧政策下的信用完整性、MRV与融资模式（2024-2025）",
+        "topic_en": "Carbon Removal (DAC/BECCS): Credit Integrity, MRV, and Financing Models under ICVCM and US/EU Policies (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 63,
+        "topic_cn": "氨燃料在航运脱碳中的角色：安全标准、NOx控制技术与港口基础设施需求评估（2024-2025）",
+        "topic_en": "Ammonia as a Marine Fuel: Safety Standards, NOx Control Technologies, and Port Infrastructure Requirements (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 64,
+        "topic_cn": "中国区域电力市场改革：可再生能源消纳、绿证交易与机制比较（2024-2025）",
+        "topic_en": "China’s Regional Power Market Reforms: Renewable Integration, Green Certificate Trading, and Consumption Mechanisms (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 65,
+        "topic_cn": "自然基解决方案（NbS）碳信用：林草与蓝碳项目的附加性、永久性与风险管理评估（2024-2025）",
+        "topic_en": "Nature-Based Solutions Carbon Credits: Additionality, Permanence, and Risk Management for Forestry, Grassland, and Blue Carbon (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 66,
+        "topic_cn": "高比例可再生电力系统的电网稳定性：Grid-Forming逆变器的功能要求、标准演进与市场影响（2024-2025）",
+        "topic_en": "Grid Stability with High Renewables: Grid-Forming Inverter Requirements, Standards Evolution, and Market Implications (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 67,
+        "topic_cn": "企业脱碳证书采购：EAC、GO与REC的真实性与双重计算风险（2024-2025）",
+        "topic_en": "Corporate Decarbonization Certificates: Integrity and Double-Counting Risks for EACs, GOs, and RECs (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 68,
+        "topic_cn": "新能源汽车退役电池梯次利用：安全监管、保险责任与二级市场标准化（2024-2025）",
+        "topic_en": "Second-Life EV Batteries: Safety Regulation, Insurance Liability, and Secondary Market Standardization (2024-2025)",
+        "category_code": "NEW_ENERGY",
+        "category_name": "新能源 & 绿色经济"
+    },
+    {
+        "id": 69,
+        "topic_cn": "DTC品牌独立站 vs 第三方平台：2025年中国出海品牌的流量主权与ROI深度对比",
+        "topic_en": "DTC Independent Sites vs. Third-Party Marketplaces: A Deep Dive into Traffic Sovereignty and ROI for Chinese Global Brands in 2025",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 70,
+        "topic_cn": "2024年全球物流“最后一公里”革新：中国物流企业在新兴市场（巴西/墨西哥）的基建投入回报分析",
+        "topic_en": "Global Last-Mile Logistics Innovation 2024: ROI Analysis of Infrastructure Investment by Chinese Logistics Firms in Emerging Markets (Brazil/Mexico)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 71,
+        "topic_cn": "虚拟偶像与合成媒体出海：AI深度合成监管、肖像权与商业授权模式比较研究（2024-2025）",
+        "topic_en": "Globalization of Virtual Idols and Synthetic Media: Comparative Study of Deepfake Regulation, Rights of Publicity, and Commercial Licensing (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 72,
+        "topic_cn": "2025年欧盟《数字服务法案》(DSA) 对中国跨境电商平台合规成本与运营架构的影响评估",
+        "topic_en": "Impact Assessment of the EU Digital Services Act (DSA) on Compliance Costs and Operational Architecture for Chinese Cross-Border E-commerce Platforms (2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 73,
+        "topic_cn": "中国神话IP在海外主机游戏市场的叙事策略与商业化路径研究 (2024-2025)",
+        "topic_en": "Narrative Strategies and Commercialization Paths for Chinese Mythology IPs in the Global Console Gaming Market (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 74,
+        "topic_cn": "跨境电商退货潮：逆向物流体系的成本挑战与解决方案优化（2024-2025）",
+        "topic_en": "The Cross-Border E-commerce Return Wave: Cost Challenges and Solution Optimization for Reverse Logistics Systems (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 75,
+        "topic_cn": "出海手游的盈利与合规边界：DSA/GDPR、COPPA与开箱机制监管的差异化影响（2024-2025）",
+        "topic_en": "Profitability and Compliance Boundaries for Exporting Mobile Games: Differential Impacts of DSA/GDPR, COPPA, and Loot Box Regulation (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 76,
+        "topic_cn": "物联网家电出海的网络安全与隐私合规：EU CRA、UK PSTI与美国IoT标签计划的对比研究（2024-2025）",
+        "topic_en": "Cybersecurity and Privacy Compliance for IoT Home Appliances Going Global: Comparative Study of the EU CRA, UK PSTI, and the US IoT Labeling Program (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 77,
+        "topic_cn": "跨区域碳边境机制与消费品牌出海：CBAM扩围预期、供应链脱碳与产品定价的策略影响（2024-2025）",
+        "topic_en": "Carbon Border Mechanisms and Consumer Brand Globalization: Strategic Impacts of CBAM Expansion, Supply Chain Decarbonization, and Product Pricing (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 78,
+        "topic_cn": "海外文化演出与巡演的制度门槛：签证、工会规则与票务平台监管的综合分析（2024-2025）",
+        "topic_en": "Institutional Barriers to Overseas Cultural Performances and Touring: Integrated Analysis of Visa, Union Rules, and Ticketing Platform Regulation (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 79,
+        "topic_cn": "一次性电子烟的全球合规博弈：TPD、FDA与英国禁令提案对中国品牌的风险与应对（2024-2025）",
+        "topic_en": "Global Compliance Game for Disposable Vapes: Risks and Responses for Chinese Brands under EU TPD, US FDA, and UK Ban Proposals (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 80,
+        "topic_cn": "出海消费App的数据跨境与合规：EU Data Act、DSA与中国PIPL的协同与冲突（2024-2025）",
+        "topic_en": "Cross-Border Data and Compliance for Consumer Apps Going Global: Synergies and Conflicts among the EU Data Act, DSA, and China’s PIPL (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 81,
+        "topic_cn": "儿童教育内容与互动玩具的全球合规矩阵：COPPA、EN71与App内数据收集的风险控制（2024-2025）",
+        "topic_en": "Global Compliance Matrix for Children’s Educational Content and Interactive Toys: Risk Control under COPPA, EN71, and In-App Data Collection (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 82,
+        "topic_cn": "2024-2025年拉美地区金融科技基础设施对中国跨境支付转化率的影响研究",
+        "topic_en": "Study on the Impact of FinTech Infrastructure in Latin America on Chinese Cross-Border Payment Conversion Rates (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 83,
+        "topic_cn": "全球网红营销ROI变局：中国品牌在TikTok与Instagram上的KOL筛选与转化归因模型",
+        "topic_en": "The Changing ROI of Global Influencer Marketing: KOL Selection and Attribution Models for Chinese Brands on TikTok vs. Instagram",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 84,
+        "topic_cn": "中国服务型机器人（送餐/清洁）在日韩老龄化社会中的B2B商业落地与运维难题",
+        "topic_en": "B2B Commercial Implementation and Maintenance Challenges of Chinese Service Robots (Delivery/Cleaning) in Aging Societies of Japan and Korea",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 85,
+        "topic_cn": "2025年美国对华投资限制令对中国出海科技初创企业融资架构与退出路径的影响",
+        "topic_en": "Impact of 2025 US Investment Restrictions on Financing Structures and Exit Strategies for Chinese Outbound Tech Startups",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 86,
+        "topic_cn": "2024-2025年欧盟CSRD与强制尽职调查（CSDDD）对亚洲时尚品牌出海供应链治理的影响评估",
+        "topic_en": "Impact Assessment of EU CSRD and CSDDD on Supply Chain Governance for Asian Fashion Brands Going Global (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 87,
+        "topic_cn": "全球旅行零售变革：中东与中国免税生态的制度差异及对中国品牌国际化的渠道策略影响（2024-2025）",
+        "topic_en": "Transformation of Global Travel Retail: Regulatory Differences between Middle East and China Duty-Free Ecosystems and Implications for Chinese Brand Internationalization (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 88,
+        "topic_cn": "全球Webtoon与数字漫画生态中中漫出海的商业模式与合规挑战",
+        "topic_en": "Business Models and Compliance Challenges for Chinese Digital Comics in the Global Webtoon Ecosystem",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 89,
+        "topic_cn": "厨房与家居用品出海的PFAS与化学品替代策略：欧盟与美国监管演进下的材料创新（2024-2025）",
+        "topic_en": "PFAS and Chemical Substitution Strategies for Exporting Kitchen and Homeware: Material Innovation under Evolving EU and US Regulations (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 90,
+        "topic_cn": "文化IP全球授权与文化挪用风险管理：法律框架、舆情监测与危机沟通策略（2024-2025）",
+        "topic_en": "Global Licensing of Cultural IP and Risk Management of Cultural Appropriation: Legal Frameworks, Public Sentiment Monitoring, and Crisis Communication (2024-2025)",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 91,
+        "topic_cn": "中国新能源汽车品牌在欧洲市场的品牌定位与渠道突破战略比较研究",
+        "topic_en": "Comparative Study of Brand Positioning and Channel Breakthrough Strategies for Chinese NEV Brands in the European Market",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 92,
+        "topic_cn": "虚拟偶像作为文化输出新载体的跨文化传播效力与商业变现模式探究",
+        "topic_en": "Exploring the Cross-Cultural Communication Efficacy and Commercial Monetization Models of Virtual Idols as a New Vehicle for Cultural Export",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 93,
+        "topic_cn": "中国新能源汽车品牌在欧盟反补贴调查背景下的本地化生产与供应链迁移战略",
+        "topic_en": "Localization Production and Supply Chain Migration Strategies for Chinese EV Brands Amidst EU Anti-Subsidy Investigations",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 94,
+        "topic_cn": "碳边境调节机制(CBAM)对中国消费品供应链出海的成本穿透与绿色转型压力",
+        "topic_en": "Cost Passthrough and Green Transition Pressure of the Carbon Border Adjustment Mechanism (CBAM) on Chinese Consumer Goods Supply Chains",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 95,
+        "topic_cn": "GDPR与CCPA对中国出海电商企业用户数据战略的合规性影响与风险评估",
+        "topic_en": "Compliance Impact and Risk Assessment of GDPR & CCPA on the User Data Strategies of Chinese Cross-Border E-commerce Firms",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 96,
+        "topic_cn": "中国移动支付巨头在“一带一路”沿线国家的普惠金融布局与地缘政治风险分析",
+        "topic_en": "Strategic Layout and Geopolitical Risk Analysis of Chinese Mobile Payment Giants' Financial Inclusion Initiatives in Belt and Road Countries",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 97,
+        "topic_cn": "便携式储能电源等中国消费级新能源产品在海外市场的应用场景与增长潜力分析",
+        "topic_en": "Analysis of Application Scenarios and Growth Potential for Chinese Consumer-Grade New Energy Products (e.g., Portable Power Stations) in Overseas Markets",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 98,
+        "topic_cn": "C-Beauty全球合规路线图：MoCRA正式实施与欧盟微塑料限制下的研发、标签与召回机制比较",
+        "topic_en": "Compliance Roadmap for C-Beauty: Comparative Analysis of R&D, Labeling, and Recall under US MoCRA and EU Microplastics Restrictions",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 99,
+        "topic_cn": "中国餐饮连锁出海合规地图：美国、欧盟与东南亚食品安全、劳动与特许经营法规比较研究",
+        "topic_en": "Compliance Map for Chinese Restaurant Chains Abroad: Comparative Study of Food Safety, Labor, and Franchising Regulations in the US, EU, and Southeast Asia",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 100,
+        "topic_cn": "动画与IP改编出海的版权与配额约束：AVMSD、DMCA与区域内容配额的战略应对",
+        "topic_en": "Copyright and Quota Constraints for Exporting Animation and IP Adaptations: Strategic Responses to AVMSD, DMCA, and Regional Content Quotas",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 101,
+        "topic_cn": "清真（Halal）体系下的美妆与食品出海：印尼与海湾国家认证、原料追溯与营销合规比较",
+        "topic_en": "Halal-Based Globalization of Beauty and Food: Comparative Study of Certification, Ingredient Traceability, and Marketing Compliance in Indonesia and the Gulf",
+        "category_code": "CONSUMER_CULTURE",
+        "category_name": "全球消费 & 文化出海"
+    },
+    {
+        "id": 102,
+        "topic_cn": "微生物组治疗商业化路径（2024-2025）：监管分类、CMC挑战与报销壁垒分析",
+        "topic_en": "Microbiome Therapeutics Commercialization Pathways (2024-2025): Regulatory Classification, CMC Challenges, and Reimbursement Barriers",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 103,
+        "topic_cn": "个性化植入物与3D打印医疗器械的合规与商业化（2024-2025）：MDR/IVDR与NMPA路径对比",
+        "topic_en": "Personalized Implants and 3D-Printed Medical Devices (2024-2025): MDR/IVDR Compliance and NMPA Market Pathways",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 104,
+        "topic_cn": "孤儿药激励框架重塑（2024-2025）：欧盟制药立法改革与美国政策辩论的战略影响分析",
+        "topic_en": "Reshaping Orphan Drug Incentives (2024-2025): Strategic Impacts of EU Pharma Reform and U.S. Policy Debates",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 105,
+        "topic_cn": "2025年脑机接口（BCI）从临床试验迈向商业应用的伦理与技术壁垒",
+        "topic_en": "From Clinical Trials to Commercialization: Ethical and Technical Barriers for Brain-Computer Interfaces (BCI) in 2025",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 106,
+        "topic_cn": "生物医药供应链韧性与本地化回流（2024-2025）：API与注射剂产能的政策驱动与成本博弈",
+        "topic_en": "Biopharma Supply Chain Resilience and Localization (2024-2025): API and Sterile Injectable Capacity Re-shoring Policy vs Cost",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 107,
+        "topic_cn": "放射性药物诊疗一体化（Lu-177/Ac-225）战略展望（2024-2025）：同位素供应、生产合规与支付模式",
+        "topic_en": "Strategic Outlook for Radiopharmaceutical Theranostics (Lu-177/Ac-225) (2024-2025): Isotope Supply, Manufacturing Compliance, and Payer Models",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 108,
+        "topic_cn": "MDR/IVDR过渡期风险管理（2024-2025）：中小MedTech企业的合规成本与退出风险",
+        "topic_en": "MDR/IVDR Transition Risk Management (2024-2025): Compliance Costs and Exit Risks for MedTech SMEs",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 109,
+        "topic_cn": "CAR-T与CAR-NK创新路线图（2024-2025）：自动化、闭合系统与成本下降路径分析",
+        "topic_en": "Roadmap for CAR-T and CAR-NK Innovation (2024-2025): Automation, Closed Systems, and Cost Reduction Trajectories",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 110,
+        "topic_cn": "下一代抗体偶联药物（ADC）的靶点多元化与旁观者效应商业化分析",
+        "topic_en": "Next-Generation Antibody-Drug Conjugates (ADCs): Target Diversification and Commercial Analysis of Bystander Effects",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 111,
+        "topic_cn": "2025年欧盟HTA法规对肿瘤与先进疗法药物（ATMP）联合评估的影响及企业应对策略",
+        "topic_en": "Strategic Implications of the EU HTA Regulation (2025) for Joint Clinical Assessments in Oncology and ATMPs",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 112,
+        "topic_cn": "美国《通胀削减法案》（IRA）药价谈判扩围（2025）下的研发管线优化：小分子与生物药的博弈",
+        "topic_en": "Portfolio Optimization under the U.S. IRA Medicare Drug Price Negotiation Expansion (2025): Small Molecules vs Biologics",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 113,
+        "topic_cn": "亚洲细胞与基因治疗产能版图（2024-2025）：冷链、工艺转移与成本管控的系统评估",
+        "topic_en": "Asia’s Cell and Gene Therapy Capacity Map (2024-2025): Cryochain Logistics, Tech Transfer, and Cost-of-Goods Control",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 114,
+        "topic_cn": "欧盟IVDR对伴随诊断共开发与准入的连锁效应（2025）：与FDA/PMDA政策的比较分析",
+        "topic_en": "Ripple Effects of the EU IVDR on Companion Diagnostics Co-Development and Market Access (2025): Comparative Policy with FDA and PMDA",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 115,
+        "topic_cn": "去中心化临床试验在肿瘤与代谢疾病的落地（2024-2025）：合规边界、技术栈与站点运营策略",
+        "topic_en": "Decentralized Clinical Trials in Oncology and Metabolic Diseases (2024-2025): Compliance Boundaries, Tech Stack, and Site Operations",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 116,
+        "topic_cn": "美国Medicare对阿尔茨海默病抗淀粉样药物的覆盖与诊断基础设施瓶颈（2024-2025）：卫生经济与临床路径评估",
+        "topic_en": "Medicare Coverage and Diagnostic Infrastructure Bottlenecks for Anti-Amyloid Alzheimer’s Therapies (2024-2025): Health Economics and Care Pathways",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 117,
+        "topic_cn": "多癌早筛（MCED）与液体活检的合规与准入争议（2024-2025）：试验设计、数据效度与支付策略",
+        "topic_en": "Multi-Cancer Early Detection and Liquid Biopsy (2024-2025): Regulatory Controversies, Trial Design, and Payer Strategies",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 118,
+        "topic_cn": "放射科医疗AI的合规新范式（2024-2025）：FDA预设变更控制计划与欧盟AI法案的双重约束",
+        "topic_en": "The New Compliance Paradigm for Medical AI in Radiology (2024-2025): FDA Predetermined Change Control Plans and the EU AI Act",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 119,
+        "topic_cn": "综合基因组检测（CGP）报销政策比较（2024-2025）：CMS NCD、欧盟HTA与中国试点",
+        "topic_en": "Comparative Reimbursement Policies for Comprehensive Genomic Profiling (2024-2025): CMS NCD, EU HTA, and China Pilots",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 120,
+        "topic_cn": "长效抗病毒治疗（HIV/HBV）的全球准入与供应链挑战（2024-2025）：中低收入市场路径研究",
+        "topic_en": "Global Access and Supply Chain Challenges for Long-Acting HIV/HBV Therapies (2024-2025): Pathways in Low- and Middle-Income Markets",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 121,
+        "topic_cn": "再生医学中外泌体与MSC产品的监管边界（2024-2025）：临床证据标准与市场前景分析",
+        "topic_en": "Regulatory Boundaries in Regenerative Medicine for Exosome and MSC Products (2024-2025): Clinical Evidence and Market Outlook",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 122,
+        "topic_cn": "跨境医疗数据流动的合规与试验运营（2024-2025）：PIPL、GDPR与美国州法的协同与冲突",
+        "topic_en": "Cross-Border Health Data Flows in Clinical Trials (2024-2025): Coordination and Conflicts among PIPL, GDPR, and U.S. State Laws",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 123,
+        "topic_cn": "ADC药物靶点内卷化趋势下的差异化开发与突围策略 (2024-2025)",
+        "topic_en": "Differentiation and Breakout Strategies for ADC Drugs Amidst Target Saturation Trends (2024-2025)",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 124,
+        "topic_cn": "后疫情时代POCT（即时检验）技术创新与应用场景拓展的战略机遇",
+        "topic_en": "Strategic Opportunities for POCT (Point-of-Care Testing) Innovation and Application Expansion in the Post-COVID Era",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 125,
+        "topic_cn": "中国NRDL国谈与生物制剂带量采购扩围（2024-2025）：生物类似药竞争格局与中标策略",
+        "topic_en": "China’s NRDL Negotiations and Biologics Volume-Based Procurement Expansion (2024-2025): Biosimilar Competition and Tender Strategies",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 126,
+        "topic_cn": "真实世界证据（RWE）在监管与支付决策中的采用（2024-2025）：FDA、EMA与NMPA路径比较",
+        "topic_en": "Regulatory Adoption of Real-World Evidence (2024-2025): FDA, EMA, and NMPA Pathways and Payer Decision-Making",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 127,
+        "topic_cn": "抗菌药物创新激励机制的比较研究（2024-2025）：美国PASTEUR法案、英国订阅制与中国AMR行动计划",
+        "topic_en": "Incentive Models for Antimicrobial Innovation (2024-2025): U.S. PASTEUR Act Prospects, UK Subscription, and China’s AMR Strategy",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 128,
+        "topic_cn": "数字疗法的融资与报销重构（2024-2025）：美国、德国DiGA与日本政策演进的比较",
+        "topic_en": "Rebooting Digital Therapeutics Financing and Reimbursement (2024-2025): Policy Evolution in the U.S., Germany’s DiGA, and Japan",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 129,
+        "topic_cn": "新生儿基因筛查扩围的伦理、报销与系统影响（2024-2025）：罕见病生态的重塑",
+        "topic_en": "Expansion of Newborn Genomic Screening (2024-2025): Ethics, Reimbursement, and Rare Disease Ecosystem Reshaping",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 130,
+        "topic_cn": "医疗服务并购与私募资本在大健康领域的监管审查（2024-2025）：质量、价格与反垄断风险评估",
+        "topic_en": "Regulatory Scrutiny of Healthcare Services M&A and Private Equity (2024-2025): Quality Outcomes, Pricing, and Antitrust Risk",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 131,
+        "topic_cn": "女性健康创新的资本与政策窗口（2024-2025）：更年期治疗、避孕技术与数字健康的整合趋势",
+        "topic_en": "Capital and Policy Windows in Women’s Health Innovation (2024-2025): Menopause Care, Contraceptive Technologies, and Digital Integration",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 132,
+        "topic_cn": "制药业脱碳与绿色生产路线图（2024-2025）：PFAS禁令、溶剂循环与供应商治理策略",
+        "topic_en": "Decarbonizing Pharma Manufacturing (2024-2025): PFAS Restrictions, Solvent Recovery, and Supplier Governance",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 133,
+        "topic_cn": "2024-2025年生物类似药浪潮：乌司他单抗与地诺单抗的可互换性、招采策略与市场影响",
+        "topic_en": "The Biosimilars Wave of 2024-2025: Interchangeability, Tendering Strategies, and the Ustekinumab/Denosumab Case",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 134,
+        "topic_cn": "世卫组织《大流行协定》与《国际卫生条例》（IHR）修订（2024-2025）：疫苗平台与采购机制重构",
+        "topic_en": "The WHO Pandemic Accord and IHR Revisions (2024-2025): Vaccine Platforms and Procurement Mechanisms Redesign",
+        "category_code": "BIOTECH_HEALTH",
+        "category_name": "生物医药 & 大健康"
+    },
+    {
+        "id": 135,
+        "topic_cn": "欧盟碳边境调节机制(CBAM)对全球制造业供应链的战略影响与企业应对策略(2024-2025)",
+        "topic_en": "Strategic Impact of the EU Carbon Border Adjustment Mechanism (CBAM) on Global Manufacturing Supply Chains and Corporate Response Strategies (2024-2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 136,
+        "topic_cn": "东盟供应链分工深化与合规门槛上升：RCEP、劳权尽职调查与企业应对（2024-2025）",
+        "topic_en": "ASEAN Supply Chain Deepening vs. Rising Compliance Barriers: RCEP, Human Rights Due Diligence, and Corporate Responses (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 137,
+        "topic_cn": "仓储自动化与协作机器人渗透：劳动力短缺、并购整合与ROI门槛的再评估（2024-2025）",
+        "topic_en": "Warehouse Automation and Cobots Penetration: Labor Shortages, M&A Consolidation, and ROI Reassessment (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 138,
+        "topic_cn": "2025年墨西哥近岸外包的基础设施瓶颈与投资回报风险评估",
+        "topic_en": "Assessment of Infrastructure Bottlenecks and ROI Risks in Mexico's Nearshoring (2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 139,
+        "topic_cn": "液化天然气（LNG）运输船产能紧缺与2025年全球能源贸易流向分析",
+        "topic_en": "LNG Carrier Capacity Shortages and Global Energy Trade Flow Analysis for 2025",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 140,
+        "topic_cn": "全球供应链管理人才短缺问题研究：技能差距分析及企业培训与保留策略(2024-2025)",
+        "topic_en": "The Global Talent Shortage in Supply Chain Management: Skill Gaps Analysis and Corporate Training and Retention Strategies (2024-2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 141,
+        "topic_cn": "欧盟CBAM由过渡期迈向正式征税的供应链重构路径（2024-2025）",
+        "topic_en": "Supply Chain Reconfiguration Pathways for the EU CBAM Transition to Full Levy (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 142,
+        "topic_cn": "先进封装与HBM产能瓶颈：半导体供应链的地缘风险与缓解策略（2024-2025）",
+        "topic_en": "Advanced Packaging and HBM Bottlenecks: Geopolitical Risks and Mitigation for the Semiconductor Supply Chain (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 143,
+        "topic_cn": "航运减排监管组合（EU ETS与FuelEU Maritime）对海运成本与网络设计的影响（2024-2025）",
+        "topic_en": "Impacts of EU ETS and FuelEU Maritime on Ocean Freight Costs and Network Design (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 144,
+        "topic_cn": "欧盟森林砍伐法规（EUDR）合规准备度与小农影响评估：咖啡/可可/棕榈油供应链（2024-2025）",
+        "topic_en": "EUDR Compliance Readiness and Smallholder Impacts across Coffee/Cocoa/Palm Oil Supply Chains (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 145,
+        "topic_cn": "强迫劳动合规新格局：UFLPA与欧盟禁令的协同与冲突对电子与光伏的影响（2024-2025）",
+        "topic_en": "Forced Labor Compliance Landscape: Interplay of UFLPA and EU Bans for Electronics and Solar (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 146,
+        "topic_cn": "绿氢供应链可行性评估：电解槽产能、可再生电价与跨境运输方案的经济性（2024-2025）",
+        "topic_en": "Green Hydrogen Supply Chain Feasibility: Electrolyzer Capacity, Renewable Power Prices, and Cross-Border Transport Economics (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 147,
+        "topic_cn": "绿色钢铁与低碳铝的跨境竞争力：CBAM、EAF与氢基DRI的产业化路径（2024-2025）",
+        "topic_en": "Cross-Border Competitiveness of Green Steel and Low-Carbon Aluminum: CBAM, EAF, and Hydrogen DRI Industrialization Pathways (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 148,
+        "topic_cn": "供应链网络的网络安全合规：SBOM、NIS2与欧盟网络安全法（CRA）的实施影响（2024-2025）",
+        "topic_en": "Supply Chain Cybersecurity Compliance: SBOM, NIS2, and EU Cyber Resilience Act Implementation Impacts (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 149,
+        "topic_cn": "超高速充电基础设施的供应链瓶颈：变压器、电缆与许可流程的跨区域对比（2024-2025）",
+        "topic_en": "DC Fast Charging Infrastructure Bottlenecks: Transformers, Cables, and Permitting—A Cross-Region Comparison (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 150,
+        "topic_cn": "制裁、影子船队与能源贸易合规：保险、监测与KYC能力建设（2024-2025）",
+        "topic_en": "Sanctions, Shadow Fleets, and Energy Trade Compliance: Insurance, Monitoring, and KYC Capability Building (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 151,
+        "topic_cn": "纺织与时尚行业的循环合规路径：EPR、数字产品护照与回收基础设施投资（2024-2025）",
+        "topic_en": "Circular Compliance in Textiles and Fashion: EPR, Digital Product Passports, and Recycling Infrastructure Investments (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 152,
+        "topic_cn": "生成式AI在供应链规划与需求预测中的应用：投资回报率(ROI)分析与实施挑战",
+        "topic_en": "Application of Generative AI in Supply Chain Planning and Demand Forecasting: ROI Analysis and Implementation Challenges",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 153,
+        "topic_cn": "气候变化对全球农业供应链及粮食安全的中期影响预测(至2025年)",
+        "topic_en": "Mid-term Impact Forecast of Climate Change on Global Agricultural Supply Chains and Food Security (by 2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 154,
+        "topic_cn": "电子产品与塑料行业循环供应链的战略实施：经济可行性与法规驱动因素分析",
+        "topic_en": "Strategic Implementation of Circular Supply Chains for Electronics and Plastics: Economic Viability and Regulatory Drivers",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 155,
+        "topic_cn": "自动驾驶卡车在北美及欧洲长途物流领域的经济可行性与法规障碍展望(至2025年)",
+        "topic_en": "Economic Viability and Regulatory Hurdles of Autonomous Trucking for Long-Haul Logistics in North America and Europe by 2025",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 156,
+        "topic_cn": "美国《通胀削减法案》与FEOC规则对电池—电动汽车供应链的再布局影响（2024-2025）",
+        "topic_en": "Impact of the IRA and FEOC Rules on Battery–EV Supply Chain Reconfiguration (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 157,
+        "topic_cn": "算力与数据中心供应链约束：GPU、变压器与制冷在扩张周期中的协调（2024-2025）",
+        "topic_en": "Compute and Data Center Supply Chain Constraints: Coordinating GPUs, Transformers, and Cooling in the Expansion Cycle (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 158,
+        "topic_cn": "全球关键航运要道扰动（红海与巴拿马运河）下的供应链抗扰度与库存策略评估（2024-2025）",
+        "topic_en": "Assessing Supply Chain Resilience and Inventory Strategies under Red Sea and Panama Canal Disruptions (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 159,
+        "topic_cn": "数字产品护照与电池护照落地路径：供应链可追溯基础设施的技术—治理框架（2024-2025）",
+        "topic_en": "Digital Product Passports and Battery Passports: Tech and Governance Frameworks for Traceability Infrastructure (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 160,
+        "topic_cn": "USMCA框架下的墨西哥近岸化：能源约束、口岸能力与跨境物流优化（2024-2025）",
+        "topic_en": "USMCA-Driven Nearshoring to Mexico: Energy Constraints, Port-of-Entry Capacity, and Cross-Border Logistics Optimization (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 161,
+        "topic_cn": "印度PLI政策的制造能力爬坡：手机—半导体—太阳能供应链的机会与瓶颈（2024-2025）",
+        "topic_en": "India’s PLI-Driven Capacity Ramp: Opportunities and Bottlenecks in Handset, Semiconductor, and Solar Supply Chains (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 162,
+        "topic_cn": "关键药品与API安全供应：美欧库存目标、激励政策与印中依赖的再平衡（2024-2025）",
+        "topic_en": "Essential Medicines and API Supply Security: Stockpile Targets, Incentives, and Rebalancing India–China Dependencies (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 163,
+        "topic_cn": "生物制剂冷链的韧性与可持续转型：PFAS限制、包装创新与碳足迹管理（2024-2025）",
+        "topic_en": "Biologics Cold Chain Resilience and Sustainability: PFAS Restrictions, Packaging Innovation, and Carbon Management (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 164,
+        "topic_cn": "电网关键设备（大功率变压器/开关设备）供应短缺：项目排期、国产替代与风险对冲（2024-2025）",
+        "topic_en": "Grid Equipment Shortages (Large Power Transformers/Switchgear): Project Scheduling, Localization, and Risk Hedging (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 165,
+        "topic_cn": "电池回收与梯次利用的政策—市场协同：欧盟电池法规、EPR与原料回收率目标（2024-2025）",
+        "topic_en": "Policy–Market Alignment for Battery Recycling and Second-Life: EU Battery Regulation, EPR, and Recovery Targets (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 166,
+        "topic_cn": "AI驱动的供应链计划与需求预测：模型治理、数据质量与组织采纳曲线（2024-2025）",
+        "topic_en": "AI-Enabled Supply Chain Planning and Demand Forecasting: Model Governance, Data Quality, and Adoption Curves (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 167,
+        "topic_cn": "贸易数字化拐点：电子提单（eBL）、MLETR与跨境法律互认对融资与风控的重塑（2024-2025）",
+        "topic_en": "Trade Digitalization Inflection: eBL, MLETR, and Cross-Border Legal Recognition Reshaping Finance and Risk (2024–2025)",
+        "category_code": "MACRO_SUPPLY_CHAIN",
+        "category_name": "宏观策略 & 供应链"
+    },
+    {
+        "id": 168,
+        "topic_cn": "多边央行数字货币桥（mBridge）与中国e-CNY在跨境支付中的协同与竞争战略分析 (2024-2025)",
+        "topic_en": "Synergies and Competitive Strategies of mBridge and China's e-CNY in Cross-Border Payments (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 169,
+        "topic_cn": "零售与批发CBDC试点的战略比较：mBridge与数字欧元对清算、AML与商业银行业务的影响（2024-2025）",
+        "topic_en": "Strategic Comparison of Retail and Wholesale CBDC Pilots: Impacts of mBridge and the Digital Euro on Settlement, AML, and Commercial Banking (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 170,
+        "topic_cn": "稳定币跨境结算的合规碎片化与产业机遇：欧盟MiCA、英国、香港与新加坡框架对比（2024-2025）",
+        "topic_en": "Regulatory Fragmentation and Industry Opportunities for Stablecoins in Cross-Border Settlement: EU MiCA, UK, Hong Kong, and Singapore Compared (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 171,
+        "topic_cn": "2024-2025年BNPL监管演进与可持续盈利模型：英国、欧盟与美国的合规差异与信用数据整合",
+        "topic_en": "BNPL Regulatory Evolution and Sustainable Profitability: Compliance Differences and Credit Data Integration in the UK, EU, and U.S. (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 172,
+        "topic_cn": "高利率周期下的数字银行盈利模型：存款定价、费用透明与资本约束的全球经验比较（2024-2025）",
+        "topic_en": "Digital Bank Profitability in a High-Rate Cycle: Global Comparative Study of Deposit Pricing, Fee Transparency, and Capital Constraints (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 173,
+        "topic_cn": "全球即时支付互联的路径与障碍：FedNow、UPI、Pix与SEPA Instant的跨境对接比较研究（2024-2025）",
+        "topic_en": "Paths and Barriers to Global Instant Payment Interoperability: Comparative Study of FedNow, UPI, Pix, and SEPA Instant (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 174,
+        "topic_cn": "美国BaaS模式的合规重构：监管趋严背景下合作银行与平台方风险再分配（2024-2025）",
+        "topic_en": "Compliance Restructuring of U.S. Banking-as-a-Service: Risk Reallocation Between Sponsor Banks and Platforms Amid Regulatory Tightening (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 175,
+        "topic_cn": "金融业量子安全迁移路线图：PQC标准、HSM与PKI改造的成本、风险与监管一致性（2024-2025）",
+        "topic_en": "Quantum-Safe Migration Roadmap for Financial Services: Costs, Risks, and Regulatory Alignment of PQC Standards, HSM, and PKI (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 176,
+        "topic_cn": "账户到账户（A2A）支付对卡组织经济学的冲击：商户转化率、风控与代付产品的竞争格局（2024-2025）",
+        "topic_en": "Impact of Account-to-Account Payments on Card Network Economics: Merchant Conversion, Risk Controls, and Payout Product Competition (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 177,
+        "topic_cn": "数字贸易融资与MLETR采纳：电子提单（eBL）与供应链金融的法律与技术障碍分析（2024-2025）",
+        "topic_en": "Digital Trade Finance and MLETR Adoption: Legal and Technical Barrier Analysis for eBL and Supply Chain Finance (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 178,
+        "topic_cn": "保险数字化服务的合规与算法伦理：价格优化、车联/健康数据与EU AI Act的交叉影响（2024-2025）",
+        "topic_en": "Compliance and Algorithmic Ethics in Digital Insurance Services: Price Optimization, Telematics/Health Data, and EU AI Act Cross-Impacts (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 179,
+        "topic_cn": "金融数据跨境流动与驻留策略：EU Data Act、EU-US DPF、中国PIPL与本地云的合规协同（2024-2025）",
+        "topic_en": "Cross-Border Financial Data Flows and Residency Strategies: Compliance Alignment Across the EU Data Act, EU-U.S. DPF, China PIPL, and Local Clouds (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 180,
+        "topic_cn": "数字财富分发平台的合规边界：游戏化、适当性评估与跨境营销规则的比较（2024-2025）",
+        "topic_en": "Compliance Boundaries of Digital Wealth Distribution Platforms: Gamification, Suitability, and Cross-Border Marketing Rules Compared (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 181,
+        "topic_cn": "数字公共基础设施（DPI）与金融普惠协同：身份、支付与信贷栈的可复制性与治理挑战（2024-2025）",
+        "topic_en": "Synergies Between Digital Public Infrastructure (DPI) and Financial Inclusion: Replicability and Governance Challenges of Identity, Payments, and Credit Stacks (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 182,
+        "topic_cn": "从获客到盈利：全球头部数字银行（Neobanks）在加息周期的商业模式转型分析",
+        "topic_en": "From Acquisition to Profitability: Analysis of Business Model Pivots of Global Top Neobanks in a High-Interest Rate Cycle",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 183,
+        "topic_cn": "超越支付：嵌入式金融（保险、信贷）在非金融平台的深化应用与市场格局展望 (2025-2025)",
+        "topic_en": "Beyond Payments: The Deepening Application and Market Outlook of Embedded Finance (Insurance, Lending) in Non-Financial Platforms (2025-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 184,
+        "topic_cn": "量子计算对全球金融系统加密安全的潜在威胁与后量子密码（PQC）迁移战略路线图分析",
+        "topic_en": "Analysis of Potential Quantum Computing Threats to Global Financial System Cryptography and the Strategic Roadmap for Post-Quantum Cryptography (PQC) Migration",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 185,
+        "topic_cn": "数字银行（Neobank）盈利困境的破解之道：可持续增长的商业模式与盈利策略比较研究",
+        "topic_en": "Solving the Neobank Profitability Puzzle: A Comparative Study of Business Models and Monetization Strategies for Sustainable Growth",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 186,
+        "topic_cn": "从开放银行到开放金融：投资与保险数据API的战略价值与生态系统竞争分析",
+        "topic_en": "From Open Banking to Open Finance: Strategic Value and Ecosystem Competition Analysis of Investment and Insurance Data APIs",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 187,
+        "topic_cn": "全球金融机构如何应对数据本地化法规挑战：跨境数据流动的合规架构与战略最佳实践",
+        "topic_en": "Navigating Data Localization Regulations: Compliance Architecture and Strategic Best Practices for Global Financial Institutions",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 188,
+        "topic_cn": "2024-2025年欧盟PSD3/PSR与开放金融（FIDA）对支付生态与风险控制的系统性影响评估",
+        "topic_en": "Systemic Impact Assessment of EU PSD3/PSR and Open Finance (FIDA) on the Payments Ecosystem and Risk Controls (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 189,
+        "topic_cn": "金融机构生成式AI与模型风险治理：EU AI Act与美国监管更新下的MRM框架、可解释性与供应商管理（2024-2025）",
+        "topic_en": "Generative AI and Model Risk Governance in Financial Services: MRM, Explainability, and Vendor Management Under the EU AI Act and U.S. Supervisory Updates (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 190,
+        "topic_cn": "泛非支付一体化的现实路径：PAPSS、移动支付与外汇管制在AfCFTA框架下的协调（2024-2025）",
+        "topic_en": "Pragmatic Pathways to Pan-African Payment Integration: Coordinating PAPSS, Mobile Money, and FX Controls Under AfCFTA (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 191,
+        "topic_cn": "RegTech与SupTech的下一阶段：机读法规、实时监管报送与数据标准化的产业化路径（2024-2025）",
+        "topic_en": "The Next Phase of RegTech and SupTech: Industrialization Pathways for Machine-Readable Rules, Real-Time Reporting, and Data Standardization (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 192,
+        "topic_cn": "数字钱包与超级应用的竞争政策拐点：DMA与NFC开放对欧洲支付版图的再塑（2024-2025）",
+        "topic_en": "Competition Policy Turning Point for Digital Wallets and Super Apps: DMA and NFC Access Reshaping Europe’s Payment Landscape (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 193,
+        "topic_cn": "企业财资的实时化与ISO 20022迁移：CBPR+、流动性可视化与API银行业务的综合效应（2024-2025）",
+        "topic_en": "Real-Time Corporate Treasury and ISO 20022 Migration: Combined Effects of CBPR+, Liquidity Visibility, and API Banking (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 194,
+        "topic_cn": "可编程支付的法律与技术落地：智能合约、事件触发与ISO 20022在主流金融系统的结合（2024-2025）",
+        "topic_en": "Legal and Technical Implementation of Programmable Payments: Combining Smart Contracts, Event Triggers, and ISO 20022 in Mainstream Financial Systems (2024-2025)",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 195,
+        "topic_cn": "多边央行数字货币桥（mBridge）项目对SWIFT体系的潜在冲击与地缘政治影响分析",
+        "topic_en": "Strategic Impact Analysis of Project mBridge on the SWIFT Ecosystem and Geopolitical Implications",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 196,
+        "topic_cn": "商业银行存款代币化与央行CBDC在批发支付场景中的协同与竞争关系",
+        "topic_en": "Synergy and Competition Between Commercial Bank Tokenized Deposits and Wholesale CBDCs in Payment Scenarios",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 197,
+        "topic_cn": "从开放银行到开放金融：巴西与英国数据共享框架的比较分析及对新兴市场的启示",
+        "topic_en": "From Open Banking to Open Finance: Comparative Analysis of Brazil and UK Frameworks and Implications for Emerging Markets",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 198,
+        "topic_cn": "先买后付（BNPL）纳入征信体系后的违约率变化趋势与消费者债务负担分析",
+        "topic_en": "Trends in Default Rates and Consumer Debt Burden Following the Inclusion of BNPL in Credit Reporting Systems",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 199,
+        "topic_cn": "以太坊Layer 2扩容方案对降低跨境汇款成本的实际效能与流动性碎片化挑战",
+        "topic_en": "Efficacy of Ethereum Layer 2 Scaling Solutions in Reducing Remittance Costs and the Challenge of Liquidity Fragmentation",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    },
+    {
+        "id": 200,
+        "topic_cn": "去中心化金融（DeFi）的全球监管趋同与分歧：美、欧、新三地监管框架对比分析",
+        "topic_en": "Global Regulatory Convergence and Divergence in Decentralized Finance (DeFi): A Comparative Analysis of US, EU, and Singapore Frameworks",
+        "category_code": "FINTECH_DIGITAL",
+        "category_name": "金融科技 & 数字服务"
+    }
+]

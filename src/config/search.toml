@@ -1,0 +1,6 @@
+[search]
+# search engine (supports "jina" or "tavily" now)
+engine = "tavily"
+timeout = 30
+jina_api_key = "your-jina-api-key"
+tavily_api_key = "your-tavily-api-key"
